@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Perfil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <header class="app-header" style="background:transparent; border:none; position:absolute; top:0; width:100%; box-sizing:border-box;">
+            <div style="flex:1;"></div>
+            <a href="index.html" class="icon-btn" style="background:rgba(255,255,255,0.8); border-radius:50%; width:35px; height:35px; display:flex; justify-content:center; align-items:center;"><i class="fa-solid fa-gear"></i></a>
+        </header>
+
+        <div class="content" style="padding:0;">
+            <div style="background:var(--primary); color:white; padding:80px 20px 30px 20px; text-align:center; border-bottom-left-radius:30px; border-bottom-right-radius:30px; margin-bottom:20px;">
+                <div style="width:100px; height:100px; background:white; border-radius:50%; margin:0 auto 15px auto; padding:4px;">
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80" style="width:100%; height:100%; border-radius:50%; object-fit:cover;" alt="Avatar">
+                </div>
+                <h2 style="color:white; margin:0;">Juan Turista</h2>
+                <p style="color:rgba(255,255,255,0.7);">juan@email.com</p>
+                <div style="margin-top:10px;">
+                    <span class="badge" style="background:var(--accent); color:#333;"><i class="fa-solid fa-crown"></i> PREMIUM</span>
+                </div>
+            </div>
+
+            <div style="padding:0 24px 24px 24px;">
+                
+                <h3 style="margin-top:0;">Gestión Offline</h3>
+                <div class="card" style="display:block;">
+                    <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                        <span>Almacenamiento usado</span>
+                        <span style="font-weight:bold; color:var(--primary);">125 MB</span>
+                    </div>
+                    <div style="width:100%; height:6px; background:#eee; border-radius:3px; margin-bottom:15px;">
+                        <div style="width:30%; height:100%; background:var(--primary); border-radius:3px;"></div>
+                    </div>
+                    <button class="btn btn-outline" style="font-size:0.8rem; padding:8px;">
+                        <i class="fa-solid fa-rotate"></i> Sincronizar Contenido
+                    </button>
+                </div>
+
+                <h3>Cuenta</h3>
+                <div class="card">
+                    <i class="fa-regular fa-credit-card" style="color:var(--text-light); margin-right:15px;"></i>
+                    <div style="flex:1;">Suscripción</div>
+                    <i class="fa-solid fa-chevron-right" style="color:#ccc; font-size:0.8rem;"></i>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-language" style="color:var(--text-light); margin-right:15px;"></i>
+                    <div style="flex:1;">Idioma (Español)</div>
+                    <i class="fa-solid fa-chevron-right" style="color:#ccc; font-size:0.8rem;"></i>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-bell" style="color:var(--text-light); margin-right:15px;"></i>
+                    <div style="flex:1;">Notificaciones</div>
+                    <div style="width:40px; height:22px; background:var(--success); border-radius:11px; position:relative;">
+                        <div style="width:18px; height:18px; background:white; border-radius:50%; position:absolute; top:2px; right:2px;"></div>
+                    </div>
+                </div>
+
+                <button class="btn" style="background:#fee2e2; color:#ef4444; margin-top:10px;">
+                    <a href="login.html" style="text-decoration:none; color:inherit;">Cerrar Sesión</a>
+                </button>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html" class="nav-item"><i class="fa-regular fa-compass"></i>Explorar</a>
+            <a href="mapa.html" class="nav-item"><i class="fa-regular fa-map"></i>Mapa</a>
+            <a href="favoritos.html" class="nav-item"><i class="fa-regular fa-heart"></i>Favoritos</a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-user"></i>Perfil</a>
+        </nav>
+    </div>
+</body>
+</html>

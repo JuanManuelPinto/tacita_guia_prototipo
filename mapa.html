@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Cádiz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .map-container {
+            width: 100%;
+            height: 100%;
+            /* Usamos un mapa base genérico pero limpiaremos la interfaz para que parezca app nativa */
+            background-color: #e5e7eb;
+            background-image: url('https://turismo.cadiz.es/sites/all/themes/corporate/images/mapa-ciudad.jpg'); 
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .pin {
+            position: absolute;
+            color: var(--primary);
+            font-size: 2rem;
+            filter: drop-shadow(0 4px 4px rgba(0,0,0,0.4));
+            cursor: pointer;
+            transition: transform 0.2s;
+            text-align: center;
+        }
+        .pin span {
+            display: block;
+            background: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.6rem;
+            color: #333;
+            font-weight: bold;
+            margin-top: -5px;
+            white-space: nowrap;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .pin:hover { transform: scale(1.1) translateY(-5px); color: var(--accent); z-index: 10; }
+        
+        .pin-user {
+            position: absolute;
+            bottom: 40%; left: 45%;
+            width: 20px; height: 20px;
+            background: #4285F4;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 10px rgba(66, 133, 244, 0.3);
+            z-index: 5;
+        }
+    </style>
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="map-container">
+            <div style="position:absolute; top:40px; left:20px; right:20px; z-index:10;">
+                <div style="background:white; padding:12px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); display:flex; align-items:center;">
+                    <i class="fa-solid fa-bars" style="color:#666; margin-right:10px;"></i>
+                    <input type="text" placeholder="Buscar en Cádiz..." style="border:none; outline:none; width:100%; font-family:inherit;">
+                    <i class="fa-solid fa-search" style="color:var(--primary);"></i>
+                </div>
+                <div style="display:flex; gap:10px; margin-top:10px; overflow-x:auto; padding-bottom:5px;">
+                    <span class="badge" style="background:var(--primary); color:white; padding:8px 12px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">Todo</span>
+                    <span class="badge" style="background:white; color:#333; padding:8px 12px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">🏛️ Historia</span>
+                    <span class="badge" style="background:white; color:#333; padding:8px 12px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">🍤 Tapas</span>
+                </div>
+            </div>
+
+            <div class="pin-user"></div>
+
+            <div class="pin" style="top: 55%; left: 50%;">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Catedral</span>
+            </div>
+
+            <a href="restaurante.html" class="pin" style="top: 52%; left: 48%; color:var(--accent);">
+                <i class="fa-solid fa-utensils"></i>
+                <span>Las Flores</span>
+            </a>
+
+            <div class="pin" style="top: 48%; left: 45%; color:#E63946;">
+                <i class="fa-solid fa-eye"></i>
+                <span>Tavira</span>
+            </div>
+
+            <div class="pin" style="top: 45%; left: 20%; color:#457b9d;">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                <span>La Caleta</span>
+            </div>
+
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html" class="nav-item"><i class="fa-regular fa-compass"></i>Explorar</a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-map"></i>Mapa</a>
+            <a href="favoritos.html" class="nav-item"><i class="fa-regular fa-heart"></i>Favoritos</a>
+            <a href="perfil.html" class="nav-item"><i class="fa-regular fa-user"></i>Perfil</a>
+        </nav>
+    </div>
+</body>
+</html>

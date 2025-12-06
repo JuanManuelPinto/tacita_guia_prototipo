@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="mobile-frame" style="border-color:#333;">
+        <header class="app-header" style="background:#1f2937; color:white; border:none;">
+            <i class="fa-solid fa-bars icon-btn" style="color:white;"></i>
+            <h1>Panel Admin</h1>
+            <div
+                style="width:30px; height:30px; background:var(--accent); border-radius:50%; display:flex; justify-content:center; align-items:center; color:#333; font-weight:bold;">
+                A</div>
+        </header>
+
+        <div class="content">
+            <h3 style="margin-top:10px;">Solicitudes Pendientes</h3>
+            <p style="font-size:0.8rem; margin-bottom:20px;">Validación de Sello de Autenticidad Gaditana</p>
+
+            <div class="card" style="display:block; border-left:4px solid var(--accent);">
+                <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                    <h3 style="margin:0;">Venta El Toro</h3>
+                    <span class="badge" style="background:#fff3cd; color:#856404;">Pendiente</span>
+                </div>
+                <p style="font-size:0.8rem; margin-bottom:10px;"><i class="fa-solid fa-location-dot"></i> Barrio de la
+                    Viña</p>
+                <div
+                    style="background:#f9fafb; padding:10px; border-radius:8px; font-size:0.75rem; color:#555; margin-bottom:15px;">
+                    "Somos una venta fundada en 1950. Especialidad en atún rojo y guisos tradicionales..."
+                </div>
+                <div style="display:flex; gap:10px;">
+                    <button class="btn"
+                        style="padding:8px; font-size:0.8rem; background:#fee2e2; color:#ef4444;">Rechazar</button>
+                    <button class="btn"
+                        style="padding:8px; font-size:0.8rem; background:#d1fae5; color:#065f46; flex:1;">
+                        <i class="fa-solid fa-certificate"></i> Conceder Sello
+                    </button>
+                </div>
+            </div>
+
+            <div class="card" style="display:block; opacity:0.6;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                    <h3 style="margin:0;">Burger Cádiz</h3>
+                    <span class="badge" style="background:#f8d7da; color:#721c24;">Rechazado</span>
+                </div>
+                <p style="font-size:0.8rem;">No cumple criterios de cocina tradicional.</p>
+            </div>
+
+            <h3 style="margin-top:30px;">Estadísticas</h3>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+                <div
+                    style="background:white; padding:15px; border-radius:12px; box-shadow:var(--shadow); text-align:center;">
+                    <div style="font-size:1.5rem; font-weight:bold; color:var(--primary);">1,240</div>
+                    <div style="font-size:0.7rem; color:#666;">Usuarios Totales</div>
+                </div>
+                <div
+                    style="background:white; padding:15px; border-radius:12px; box-shadow:var(--shadow); text-align:center;">
+                    <div style="font-size:1.5rem; font-weight:bold; color:var(--accent);">85</div>
+                    <div style="font-size:0.7rem; color:#666;">Sellos Activos</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reproductor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="mobile-frame" style="background-color:#1f2937; color:white;">
+        <header class="app-header" style="background:transparent; border:none;">
+            <a href="ruta.html" class="icon-btn" style="color:white;"><i class="fa-solid fa-chevron-down"></i></a>
+            <h1 style="color:white;">Reproduciendo</h1>
+            <div style="width:24px"></div>
+        </header>
+
+        <div class="content" style="display:flex; flex-direction:column; justify-content:center; align-items:center;">
+            <img src="https://s1.abcstatics.com/lavozdigital/www/multimedia/provincia/2024/10/22/teatro-romano-R8LR2b6XZhO06ePYK6ZuDpI-1200x840@abc.jpeg"
+                style="width:250px; height:250px; border-radius:20px; object-fit:cover; box-shadow:0 20px 40px rgba(0,0,0,0.5); margin-bottom:40px;">
+
+            <div style="width:100%; margin-bottom:30px;">
+                <h2 style="color:white; margin-bottom:5px;">El Descubrimiento</h2>
+                <p style="color:#9ca3af;">Teatro Romano de Cádiz</p>
+            </div>
+
+            <div
+                style="width:100%; height:4px; background:#4b5563; border-radius:2px; margin-bottom:10px; position:relative;">
+                <div style="width:35%; height:100%; background:var(--accent); border-radius:2px;"></div>
+                <div
+                    style="position:absolute; left:35%; top:-4px; width:12px; height:12px; background:white; border-radius:50%;">
+                </div>
+            </div>
+            <div
+                style="width:100%; display:flex; justify-content:space-between; font-size:0.75rem; color:#9ca3af; margin-bottom:40px;">
+                <span>01:15</span>
+                <span>03:45</span>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:40px;">
+                <i class="fa-solid fa-backward-step fa-xl" style="color:white; cursor:pointer;"></i>
+                <div
+                    style="width:70px; height:70px; background:var(--accent); border-radius:50%; display:flex; justify-content:center; align-items:center; color:#1f2937; font-size:1.5rem; cursor:pointer;">
+                    <i class="fa-solid fa-pause"></i>
+                </div>
+                <i class="fa-solid fa-forward-step fa-xl" style="color:white; cursor:pointer;"></i>
+            </div>
+
+            <div style="margin-top:30px; background:rgba(255,255,255,0.1); padding:8px 16px; border-radius:20px;">
+                <p style="color:var(--success); font-size:0.75rem;"><i class="fa-solid fa-check-circle"></i> Disponible
+                    Offline</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

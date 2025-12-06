@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Favoritos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <header class="app-header">
+            <h1 style="margin-left:0;">Guardado</h1>
+            <div style="font-size:0.8rem; color:var(--text-light);">3 items</div>
+        </header>
+
+        <div class="content">
+            <div style="display:flex; gap:10px; margin-bottom:20px; overflow-x:auto;">
+                <span class="badge" style="background:var(--primary); color:white; padding:8px 16px;">Todo</span>
+                <span class="badge" style="background:white; border:1px solid #eee; color:#666; padding:8px 16px;">Rutas</span>
+                <span class="badge" style="background:white; border:1px solid #eee; color:#666; padding:8px 16px;">Lugares</span>
+            </div>
+
+            <a href="ruta.html" class="card">
+                <img src="https://institucional.cadiz.es/sites/default/files/styles/ancho-470/public/eventos/2024-09/gadir1_0.jpg?itok=uTWnbTau" alt="Cádiz">
+                <div style="flex:1;">
+                    <h3>Cádiz Fenicia</h3>
+                    <p style="color:var(--success); font-size:0.75rem;"><i class="fa-solid fa-circle-check"></i> Descargado Offline</p>
+                </div>
+                <i class="fa-solid fa-heart" style="color:#ef4444;"></i>
+            </a>
+
+            <a href="restaurante.html" class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5D5KpMZ2hbkG9s-dr55V9g5BbZH64az8P6Q&s" alt="Comida">
+                <div style="flex:1;">
+                    <h3>Freiduría Las Flores</h3>
+                    <p style="font-size:0.75rem;">Plaza de las Flores</p>
+                </div>
+                <i class="fa-solid fa-heart" style="color:#ef4444;"></i>
+            </a>
+
+            <div class="card">
+                <img src="https://cdn.applievent.com/entertainment/media/news/2023-08-03_115109_8107.jpeg" alt="Carnaval">
+                <div style="flex:1;">
+                    <h3>Final del Falla</h3>
+                    <p style="font-size:0.75rem;">12 Feb &bull; Teatro Falla</p>
+                </div>
+                <i class="fa-solid fa-heart" style="color:#ef4444;"></i>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html" class="nav-item"><i class="fa-regular fa-compass"></i>Explorar</a>
+            <a href="mapa.html" class="nav-item"><i class="fa-regular fa-map"></i>Mapa</a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-heart"></i>Favoritos</a>
+            <a href="perfil.html" class="nav-item"><i class="fa-regular fa-user"></i>Perfil</a>
+        </nav>
+    </div>
+</body>
+</html>

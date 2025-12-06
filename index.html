@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <header class="app-header">
+            <i class="fa-solid fa-bars icon-btn"></i>
+            <h1>Explorar Cádiz</h1>
+            <a href="premium.html" class="icon-btn" style="color:var(--accent)"><i class="fa-solid fa-crown"></i></a>
+        </header>
+
+        <div class="content">
+            <div style="background:linear-gradient(135deg, #1e1e1e, #4a4a4a); color:white; padding:20px; border-radius:var(--radius); margin-bottom:24px;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <div>
+                        <h3 style="margin:0;">Pásate a Premium</h3>
+                        <p style="color:#ccc; font-size:0.75rem; margin-top:5px;">Modo 100% Offline activo.</p>
+                    </div>
+                    <a href="premium.html" class="btn btn-gold" style="font-size:0.8rem; padding:8px 16px; width:auto;">Ver</a>
+                </div>
+            </div>
+
+            <h2 style="display:flex; justify-content:space-between; align-items:center;">
+                Qué hacer hoy
+                <a href="agenda.html" style="font-size:0.8rem; color:var(--primary); text-decoration:none;">Ver todo</a>
+            </h2>
+            <a href="agenda.html" class="card" style="background:#fff0f0; border-color:#ffcccc;">
+                <div style="background:#ef4444; color:white; width:50px; height:50px; border-radius:12px; display:flex; flex-direction:column; justify-content:center; align-items:center; margin-right:15px;">
+                    <span style="font-size:0.7rem; font-weight:bold;">HOY</span>
+                    <span style="font-size:1.1rem; font-weight:bold;">12</span>
+                </div>
+                <div style="flex:1;">
+                    <h3 style="color:#b91c1c;">Agenda Cultural</h3>
+                    <p>3 eventos cerca de ti ahora</p>
+                </div>
+                <i class="fa-solid fa-calendar-day" style="color:#ef4444;"></i>
+            </a>
+
+            <h2>Rutas Populares</h2>
+            <a href="ruta.html" class="card">
+                <img src="https://image.ondacero.es/clipping/cmsimages02/2024/09/12/88DCACF7-3AD1-41DA-B45E-732434388B4E/monumento-que-preside-puertas-tierra-cadiz-ciclo-cadiz-fenicia_103.jpg?crop=1820,1365,x115,y0&width=1200&height=900&optimize=low&format=webply" alt="Cádiz">
+                <div style="flex:1;">
+                    <span class="badge badge-free">GRATIS</span>
+                    <h3>Cádiz Fenicia</h3>
+                    <p><i class="fa-regular fa-clock"></i> 45 min &bull; <i class="fa-solid fa-shoe-prints"></i> 1.2 km</p>
+                </div>
+                <i class="fa-solid fa-chevron-right" style="color:#ccc"></i>
+            </a>
+
+            <div class="card" style="opacity:0.8;">
+                <img src="https://e01-phantom-elmundo.uecdn.es/24da8cd5cfdb8ed05026ee6cad04ea56/crop/0x0/3072x2048/resize/828/f/webp/assets/multimedia/imagenes/2023/02/18/16767226944043.jpg" alt="Carnaval">
+                <div style="flex:1;">
+                    <span class="badge badge-premium"><i class="fa-solid fa-lock"></i> PREMIUM</span>
+                    <h3>Leyendas del Carnaval</h3>
+                    <p><i class="fa-regular fa-clock"></i> 2h &bull; <i class="fa-solid fa-headphones"></i> Audio 3D</p>
+                </div>
+            </div>
+
+            <h2>Gastronomía</h2>
+            <a href="restaurante.html" class="card">
+                <img src="https://spendinresizer.azurewebsites.net/api/Resizer/https%253A%252F%252Fspendin.blob.core.windows.net%252Fdata%252FFotos%252FFotosOriginales%252FArticulos%252F8943%252Fppal-ORIG0008943.jpg?maxwidth=1080&maxheight=1080" alt="Tapas">
+                <div style="flex:1;">
+                    <h3>Freiduría Las Flores</h3>
+                    <p style="color:var(--accent); font-weight:600; font-size:0.75rem;">
+                        <i class="fa-solid fa-certificate"></i> Sello de Autenticidad
+                    </p>
+                </div>
+                <i class="fa-solid fa-chevron-right" style="color:#ccc"></i>
+            </a>
+        </div>
+
+        <nav class="navbar">
+            <a href="#" class="nav-item active"><i class="fa-solid fa-compass"></i>Explorar</a>
+            <a href="mapa.html" class="nav-item"><i class="fa-solid fa-map"></i>Mapa</a>
+            <a href="favoritos.html" class="nav-item"><i class="fa-regular fa-heart"></i>Favoritos</a>
+            <a href="perfil.html" class="nav-item"><i class="fa-regular fa-user"></i>Perfil</a>
+        </nav>
+    </div>
+</body>
+</html>
